@@ -20,7 +20,8 @@ def _as_tensor(x):
 
 class Tensor:
     __slots__ = {"_backward", "_children", "data", "grad", "requires_grad"}
-    __array_ufunc__ = None  # This overrides numpy behavior for __add__
+    __array_ufunc__ = None
+    # This overrides numpy behavior for __add__
     # in a + b where a is numpy array
     # it will call __radd__ for Tensor
     # if b is a Tensor.
