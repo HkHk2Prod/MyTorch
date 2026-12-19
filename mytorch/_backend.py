@@ -9,7 +9,7 @@ import os
 _device = os.environ.get("MYTORCH_DEVICE", "cpu")
 
 if _device == "cuda":
-    import cupy as xp
+    import cupy as xp  # type: ignore[import-not-found]
 else:
     import numpy as xp
 
